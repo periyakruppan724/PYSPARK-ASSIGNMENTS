@@ -1,0 +1,7 @@
+.python-version
+/External Libraries
+/Scratches and Consoles
+.idea/
+__pycache__/
+*.py[cod]
+spark-warehouse/
